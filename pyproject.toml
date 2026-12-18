@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auth-log-analyzer"
+version = "1.0.0"
+description = "Defensive analyzer for Linux auth.log / secure files: brute-force detection, top attacker IPs, targeted users, sudo audit."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Qamar Iqbal" }]
+keywords = ["cybersecurity", "log-analysis", "brute-force", "ssh", "soc", "blue-team"]
+
+[project.scripts]
+authlog = "authlog.cli:main"
+
+[tool.setuptools]
+packages = ["authlog"]

@@ -1,0 +1,14 @@
+Dec 18 09:01:12 server sshd[1201]: Accepted publickey for qamar from 192.168.1.20 port 51200 ssh2
+Dec 18 09:02:03 server sudo:    qamar : TTY=pts/0 ; PWD=/home/qamar ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Dec 18 09:15:44 server sshd[1310]: Failed password for invalid user admin from 203.0.113.7 port 40001 ssh2
+Dec 18 09:15:47 server sshd[1310]: Failed password for invalid user admin from 203.0.113.7 port 40002 ssh2
+Dec 18 09:15:50 server sshd[1311]: Failed password for root from 203.0.113.7 port 40003 ssh2
+Dec 18 09:15:53 server sshd[1311]: Failed password for root from 203.0.113.7 port 40004 ssh2
+Dec 18 09:15:56 server sshd[1312]: Invalid user oracle from 203.0.113.7 port 40005
+Dec 18 09:15:59 server sshd[1312]: Failed password for invalid user oracle from 203.0.113.7 port 40005 ssh2
+Dec 18 09:16:02 server sshd[1313]: Failed password for ubuntu from 203.0.113.7 port 40006 ssh2
+Dec 18 09:16:05 server sshd[1313]: Failed password for ubuntu from 203.0.113.7 port 40007 ssh2
+Dec 18 10:40:11 server sshd[1500]: Failed password for qamar from 198.51.100.23 port 51000 ssh2
+Dec 18 10:40:20 server sshd[1500]: Accepted password for qamar from 198.51.100.23 port 51001 ssh2
+Dec 18 11:05:00 server sshd[1600]: session opened for user qamar by (uid=0)
+Dec 18 11:30:00 server sshd[1600]: session closed for user qamar
